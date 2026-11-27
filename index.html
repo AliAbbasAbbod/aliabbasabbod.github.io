@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="الموقع الشخصي لعلي عباس عبود، باحث ومطور تطبيقات Android. تعرّف على تطبيقاته وسيرته الذاتية وروابطه البحثية.">
   <meta name="theme-color" content="#102e35">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_IQ">
+  <meta property="og:title" content="علي عباس عبود | باحث ومطور تطبيقات">
+  <meta property="og:description" content="11 تطبيق Android عربي في التعليم والخدمات والإنتاجية وشؤون العائلة، مع السيرة الذاتية والروابط البحثية.">
+  <meta property="og:url" content="https://aliabbasabbod.github.io/">
+  <meta property="og:image" content="https://aliabbasabbod.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="علي عباس عبود، باحث في علوم الحاسوب ومطوّر تطبيقات Android">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://aliabbasabbod.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23102e35'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='bold' fill='%23badbcd' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E">
   <title>علي عباس عبود | باحث ومطور تطبيقات</title>
   <style>
     :root{color-scheme:light;--bg:#f6f7f3;--surface:#fff;--text:#172d32;--muted:#5e7072;--line:#dce5df;--accent:#176c60;--accent-light:#e4f1ea;--hero:#102e35;--hero-muted:#c1d5d0;--shadow:0 12px 35px rgba(22,51,48,.05)}
@@ -64,6 +76,8 @@
     .footer-contact p{margin:2px 0 0;color:var(--muted);font-size:12px}
     .footer-contact .email-link{max-width:100%;padding:7px 10px;font-size:13px}
     .footer-copyright{padding-top:5px;border-top:1px solid var(--line);font-size:11px;text-align:center}
+    .visits::before{content:"·";margin:0 8px;opacity:.6}
+    .visits[hidden]{display:none}
     @media(max-width:600px){.section{padding:28px 0}.footer-contact{align-items:flex-start;flex-direction:column;gap:8px}.footer-contact .email-link{font-size:12px;padding:5px 8px}}
     .about-contact p{font-size:13px;margin:0 0 10px}
     .email-link{display:flex;align-items:center;justify-content:space-between;gap:10px;direction:ltr;text-decoration:none;color:var(--accent);font-size:clamp(12px,2.8vw,14px);font-weight:bold;padding:13px;border:1px solid var(--line);border-radius:9px;background:var(--surface)}
@@ -72,9 +86,27 @@
     @media(max-width:850px){.about{grid-template-columns:1fr;gap:24px}.about h2,.about-intro>p:not(.section-label){max-width:none}}
     @media(max-width:600px){.about{padding:24px;gap:24px}.about-resources{padding:16px}.about-links{margin:0;gap:8px}.about-links a{padding:10px 8px;font-size:11px}.email-link{gap:6px;font-size:12px}}
     @media(prefers-reduced-motion:reduce){.app,.about-links a,.actions a{transition:none}}
+
+    /* Category filters, status labels and new-app badges. */
+    .filters{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 22px}
+    .filters button{font:inherit;font-size:13px;font-weight:bold;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 15px;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+    .filters button:hover{border-color:var(--accent);color:var(--accent)}
+    .filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+    body.dark .filters button[aria-pressed="true"]{color:#102e35}
+    .filters .count{font-size:11px;opacity:.75;font-variant-numeric:tabular-nums}
+    .app[hidden]{display:none}
+    .app-top{gap:8px}
+    .app-number{margin-inline-start:auto}
+    .badge-new{font-size:11px;font-weight:bold;line-height:1.6;padding:1px 9px;border-radius:999px;background:#fbe9c8;color:#7a4a05}
+    body.dark .badge-new{background:#5b4419;color:#ffe2ab}
+    .soon{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:46px;padding:10px 14px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-size:13px;font-weight:bold}
+    @media(prefers-reduced-motion:reduce){.filters button{transition:none}}
   </style>
 </head>
 <body>
+  <script>
+    (function(){var d=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;try{var s=localStorage.getItem('ali-theme');if(s==='dark'||s==='light')d=s==='dark';}catch(e){}if(d)document.body.classList.add('dark');})();
+  </script>
   <a class="skip" href="#main">الانتقال إلى المحتوى</a>
   <header>
     <div class="wrap">
@@ -90,7 +122,8 @@
       <div class="hero" id="top">
         <div>
           <h1>أفكار تتحوّل إلى<br>حلول تخدم الناس.</h1>
-          <div class="hero-actions"><a class="button button-primary" href="#apps">استعرض تطبيقاتي ←</a><a class="button button-outline" href="AliCV%202026%20Ar.pdf">عرض السيرة الذاتية</a></div>
+          <p>باحث في علوم الحاسوب ومطوّر تطبيقات Android.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#apps">استعرض تطبيقاتي ←</a><a class="button button-outline" href="AliCV-2026-Ar.pdf">عرض السيرة الذاتية</a></div>
         </div>
         <div class="hero-mark" aria-hidden="true">AA</div>
       </div>
@@ -107,7 +140,7 @@
         <div class="about-resources">
           <h3 class="resource-label">السيرة الذاتية والملفات المهنية</h3>
           <div class="about-links">
-            <a class="cv-link" href="AliCV%202026%20Ar.pdf"><span class="resource-name"><svg class="resource-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8ZM14 2v6h6M8 13h8M8 17h5"/></svg>السيرة الذاتية · PDF</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+            <a class="cv-link" href="AliCV-2026-Ar.pdf"><span class="resource-name"><svg class="resource-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8ZM14 2v6h6M8 13h8M8 17h5"/></svg>السيرة الذاتية · PDF</span><span class="link-arrow" aria-hidden="true">↗</span></a>
             <a href="https://github.com/AliAbbasAbbod" lang="en" dir="ltr"><span>GitHub</span><span class="link-arrow" aria-hidden="true">↗</span></a>
             <a href="https://orcid.org/0000-0002-1597-9958" lang="en" dir="ltr"><span>ORCID</span><span class="link-arrow" aria-hidden="true">↗</span></a>
             <a href="https://www.scopus.com/authid/detail.uri?authorId=59653103100" lang="en" dir="ltr"><span>Scopus</span><span class="link-arrow" aria-hidden="true">↗</span></a>
@@ -116,15 +149,26 @@
       </div>
     </section>
     <section class="section" id="apps" aria-labelledby="apps-title">
-      <div class="section-heading"><div><p class="section-label">أعمالي / تطبيقات Android</p><h2 id="apps-title">تطبيقات صُممت للاحتياجات يومية</h2></div></div>
-      <div class="apps">
-        <article class="app"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 3v5a4 4 0 0 0 8 0V3M4 3h4m4 0h4M10 12v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="10" r="2"/></svg></span><span class="app-number">01</span></div><h3>أطباء ذي قار</h3><p>دليل الأطباء والعيادات في محافظة ذي قار، لتسهيل الوصول إلى معلومات العيادات والحجز.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.ali.dhiqar_doctors">عرض على Google Play ←</a></div></article>
-        <article class="app"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 11l2 2 4-4M9 17h6"/></svg></span><span class="app-number">02</span></div><h3>سجل الحضور والتقييم</h3><p>تنظيم سجلات الحضور والتقييم ومتابعتها بسهولة.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.ali.attendance_log">عرض على Google Play ←</a></div></article>
-        <article class="app"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6M22 9v7"/></svg></span><span class="app-number">03</span></div><h3>ترقيتي العلمية</h3><p>مساعدة الأكاديميين على حساب نقاط الترقية العلمية وتنظيم متطلباتها.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.academicpromotion">عرض على Google Play ←</a></div></article>
-        <article class="app"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13 4H5a2 2 0 0 0-2 2v14h14a2 2 0 0 0 2-2v-7M9 15l1-4L19 2l3 3-9 9-4 1ZM7 7h3M7 19h8"/></svg></span><span class="app-number">04</span></div><h3>ملاحظات اليوم</h3><p>تدوين الملاحظات وترتيب المهام والأفكار اليومية في مكان واحد.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.daynote">عرض على Google Play ←</a></div></article>
-        <article class="app"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 7h15l-4-4M21 17H6l4 4M18 7l-4 4M6 17l4-4"/></svg></span><span class="app-number">05</span></div><h3>تبادل مختبرين</h3><p>تسهيل التعاون بين مطوّري Android للوصول إلى مختبرين وجمع الملاحظات حول تطبيقاتهم.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.testerexchange">عرض على Google Play ←</a></div></article>
-        <article class="app"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h1m6 0h1m-8 4h1m6 0h1m-8 4h1m6 0h1"/></svg></span><span class="app-number">06</span></div><h3>حاسبة الراتب التقاعدي العراقي</h3><p>تقدير الراتب التقاعدي بحسب البيانات المدخلة. النتائج استرشادية، والتطبيق مستقل وغير تابع لجهة حكومية.</p></article>
-        <article class="app"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="app-number">07</span></div><h3>طاقة شمسية</h3><p>تطبيق طاقة شمسية.</p></article>
+      <div class="section-heading"><div><p class="section-label">أعمالي / تطبيقات Android</p><h2 id="apps-title">تطبيقات صُممت للاحتياجات اليومية</h2><p>11 تطبيقاً عربياً في التعليم والخدمات والإنتاجية وشؤون العائلة.</p></div></div>
+      <div class="filters" id="filters" role="group" aria-label="تصفية التطبيقات حسب الفئة" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">الكل <span class="count"></span></button>
+        <button type="button" data-filter="edu" aria-pressed="false">التعليم <span class="count"></span></button>
+        <button type="button" data-filter="service" aria-pressed="false">الخدمات والمجتمع <span class="count"></span></button>
+        <button type="button" data-filter="work" aria-pressed="false">الإنتاجية والعمل <span class="count"></span></button>
+        <button type="button" data-filter="family" aria-pressed="false">العائلة والمنزل <span class="count"></span></button>
+      </div>
+      <div class="apps" id="apps-list">
+        <article class="app" data-cat="service"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 3v5a4 4 0 0 0 8 0V3M4 3h4m4 0h4M10 12v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="10" r="2"/></svg></span><span class="app-number">01</span></div><h3>أطباء ذي قار</h3><p>دليل الأطباء والعيادات في محافظة ذي قار، لتسهيل الوصول إلى معلومات العيادات والحجز.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.ali.dhiqar_doctors">عرض على Google Play ←</a></div></article>
+        <article class="app" data-cat="edu"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 11l2 2 4-4M9 17h6"/></svg></span><span class="app-number">02</span></div><h3>سجل الحضور والتقييم</h3><p>تنظيم سجلات الحضور والتقييم ومتابعتها بسهولة.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.ali.attendance_log">عرض على Google Play ←</a></div></article>
+        <article class="app" data-cat="edu"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6M22 9v7"/></svg></span><span class="app-number">03</span></div><h3>ترقيتي العلمية</h3><p>مساعدة الأكاديميين على حساب نقاط الترقية العلمية وتنظيم متطلباتها.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.academicpromotion">عرض على Google Play ←</a></div></article>
+        <article class="app" data-cat="work"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13 4H5a2 2 0 0 0-2 2v14h14a2 2 0 0 0 2-2v-7M9 15l1-4L19 2l3 3-9 9-4 1ZM7 7h3M7 19h8"/></svg></span><span class="app-number">04</span></div><h3>مفكرة اليوم</h3><p>تدوين الملاحظات وترتيب المهام والأفكار اليومية في مكان واحد.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.daynote">عرض على Google Play ←</a></div></article>
+        <article class="app" data-cat="work"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 7h15l-4-4M21 17H6l4 4M18 7l-4 4M6 17l4-4"/></svg></span><span class="app-number">05</span></div><h3>تبادل مختبرين</h3><p>تسهيل التعاون بين مطوّري Android للوصول إلى مختبرين وجمع الملاحظات حول تطبيقاتهم.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.testerexchange">عرض على Google Play ←</a></div></article>
+        <article class="app" data-cat="service"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h1m6 0h1m-8 4h1m6 0h1m-8 4h1m6 0h1"/></svg></span><span class="app-number">06</span></div><h3>حاسبة التقاعد العراقية</h3><p>تقدير الراتب التقاعدي بحسب البيانات المدخلة. النتائج استرشادية، والتطبيق مستقل وغير تابع لجهة حكومية.</p><div class="actions"><span class="soon">قريباً على Google Play</span></div></article>
+        <article class="app" data-cat="service"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="app-number">07</span></div><h3>طاقة شمسية</h3><p>تصميم منظومة شمسية منزلية تناسب أجواء العراق: حساب استهلاك الأجهزة، واقتراح الألواح والبطاريات والإنفرتر، مع دليل للتركيب والسلامة وتشخيص الأعطال.</p><div class="actions"><span class="soon">قريباً على Google Play</span></div></article>
+        <article class="app" data-cat="edu"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg></span><span class="app-number">08</span><span class="badge-new">جديد</span></div><h3>رُشد</h3><p>مساحة عمل للمرشد التربوي: سجلات الطلاب والحالات والمقابلات والغيابات والمتابعات في مكان واحد، مع تقارير جاهزة للطباعة ونسخ احتياطي مشفّر.</p><div class="actions"><span class="soon">قريباً على Google Play</span></div></article>
+        <article class="app" data-cat="family"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5V12M5 16.5V12h14v4.5M12 12v4.5"/></svg></span><span class="app-number">09</span><span class="badge-new">جديد</span></div><h3>سجل العائلة</h3><p>بناء شجرة العائلة وتوثيق الأفراد وصلات القرابة، مع تذكير بأعياد الميلاد والمناسبات، ومشاركة السجل ودمجه مع الأقارب عبر نسخ مشفّرة.</p><div class="actions"><span class="soon">قريباً على Google Play</span></div></article>
+        <article class="app" data-cat="work"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z"/><circle cx="10" cy="11" r="2"/><path d="M7 16c.5-1.5 1.6-2.2 3-2.2s2.5.7 3 2.2M14 2v6h6"/></svg></span><span class="app-number">10</span><span class="badge-new">جديد</span></div><h3>جدير</h3><p>إنشاء سيرة ذاتية احترافية بقوالب متعددة، منها قالب مناسب لأنظمة الفرز الآلي، مع عبارات جاهزة حسب المهنة ومعاينة وتصدير مباشر.</p><div class="actions"><span class="soon">قريباً على Google Play</span></div></article>
+        <article class="app" data-cat="family"><div class="app-top"><span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 11h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6v-3ZM2 11h2m16 0h2M9 7c0-1 1-1.5 1-2.5M13 7c0-1 1-1.5 1-2.5"/></svg></span><span class="app-number">11</span><span class="badge-new">جديد</span></div><h3>شنو أطبخ؟</h3><p>اقتراح الوجبات اليومية وخطط الطعام من المطبخ العراقي والعربي بوصفات خطوة بخطوة، مع قائمة المواد المطلوبة وتنبيه بموعد تحضير كل وجبة.</p><div class="actions"><span class="soon">قريباً على Google Play</span></div></article>
       </div>
     </section>
   </main>
@@ -137,7 +181,7 @@
         </div>
         <a class="email-link" href="mailto:AliAbbasAbbod17@gmail.com"><bdi>AliAbbasAbbod17@gmail.com</bdi><span aria-hidden="true">↗</span></a>
       </section>
-      <div class="footer-copyright"><bdi>© 2026 Ali Abbas Abbod</bdi></div>
+      <div class="footer-copyright"><bdi>© 2026 Ali Abbas Abbod</bdi><span class="visits" id="visits" hidden><span aria-hidden="true">👁</span> <bdi id="visits-count"></bdi> زيارة</span></div>
     </div>
   </footer>
   <script>
@@ -149,6 +193,37 @@
       function update(){document.body.classList.toggle('dark',dark);button.setAttribute('aria-pressed',String(dark));button.textContent=dark?'الوضع النهاري':'الوضع الليلي';}
       update();
       button.addEventListener('click',function(){dark=!dark;update();try{localStorage.setItem('ali-theme',dark?'dark':'light');}catch(error){}});
+    })();
+    (function(){
+      const bar=document.getElementById('filters');
+      const apps=Array.from(document.querySelectorAll('#apps-list .app'));
+      const buttons=Array.from(bar.querySelectorAll('button'));
+      buttons.forEach(function(b){
+        const f=b.dataset.filter;
+        b.querySelector('.count').textContent='('+apps.filter(function(a){return f==='all'||a.dataset.cat===f;}).length+')';
+        b.addEventListener('click',function(){
+          buttons.forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
+          apps.forEach(function(a){a.hidden=!(f==='all'||a.dataset.cat===f);});
+        });
+      });
+      bar.hidden=false;
+    })();
+  </script>
+  <script>
+    /* عداد الزيارات (GoatCounter). ضع رمز حسابك بين علامتي الاقتباس، مثل 'aliabbas'. يبقى العداد مخفياً ما دام الرمز فارغاً. */
+    (function(){
+      var GC='aliabbasabbod';
+      if(!GC)return;
+      var base='https://'+GC+'.goatcounter.com';
+      var s=document.createElement('script');
+      s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter',base+'/count');
+      document.body.appendChild(s);
+      fetch(base+'/counter/TOTAL.json').then(function(r){return r.ok?r.json():Promise.reject();}).then(function(d){
+        var n=typeof d.count==='number'?d.count.toLocaleString('en-US'):String(d.count||'').trim();
+        if(!n||n==='0')return;
+        document.getElementById('visits-count').textContent=n;
+        document.getElementById('visits').hidden=false;
+      }).catch(function(){});
     })();
   </script>
 </body>
