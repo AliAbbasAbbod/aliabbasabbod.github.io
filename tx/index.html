@@ -41,6 +41,15 @@
     .primary { background: var(--green); color: #fff; }
     .secondary { border: 1.5px solid var(--blue); color: var(--blue); }
     small { display: block; margin-top: 16px; color: var(--soft); font-size: 12px; }
+    .hint {
+      background: #fff8e1; color: #6d4c00; border: 1px solid #ffd54f;
+      border-radius: 12px; padding: 10px 12px; font-size: 13px; line-height: 1.6;
+      margin-bottom: 4px;
+    }
+    @media (prefers-color-scheme: dark) {
+      .hint { background: #2e2614; color: #ffe082; border-color: #8d6e00; }
+    }
+    [hidden] { display: none !important; }
   </style>
 </head>
 <body>
@@ -49,6 +58,7 @@
     <h1>تطبيق مُشارَك معك</h1>
     <div class="app" id="app-name">على تبادل مختبرين</div>
     <p>اختبره داخل تطبيق <b>تبادل مختبرين</b>، وسجّل فحصك اليومي ليحصل صاحبه على 12 مختبرًا لمدة 14 يومًا.</p>
+    <div class="hint" id="iab-hint" hidden>إن ظهرت رسالة «مغادرة التطبيق» اضغط <b>«متابعة»</b> ليفتح تبادل مختبرين.</div>
     <a class="btn primary" id="open" href="#">افتح في تبادل مختبرين</a>
     <a class="btn secondary" id="store"
        href="https://play.google.com/store/apps/details?id=com.aliabbas.testerexchange">
@@ -72,8 +82,25 @@
       var intent = 'intent://' + target +
         '#Intent;scheme=https;package=com.aliabbas.testerexchange;' +
         'S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
-      var isAndroid = /Android/i.test(navigator.userAgent);
+      var ua = navigator.userAgent;
+      var isAndroid = /Android/i.test(ua);
       document.getElementById('open').href = isAndroid ? intent : store;
+
+      // ماسنجر وفيسبوك وإنستغرام يفتحون الرابط في متصفحهم الداخلي بدل
+      // تسليمه للتطبيق، ثم يسألون «مغادرة التطبيق؟» عند فتحه
+      if (/FBAN|FBAV|FB_IAB|FBIOS|Messenger|Instagram/i.test(ua)) {
+        document.getElementById('iab-hint').hidden = false;
+      }
+
+      // محاولة فتح التطبيق تلقائيًا مرة واحدة لكل رابط، فلا يحتاج المستخدم
+      // للضغط على الزر (ولا تتكرر إن رجع إلى الصفحة)
+      var key = 'tx-auto-' + app;
+      var tried = false;
+      try { tried = sessionStorage.getItem(key) === '1'; } catch (e) {}
+      if (isAndroid && app && !tried) {
+        try { sessionStorage.setItem(key, '1'); } catch (e) {}
+        setTimeout(function () { location.href = intent; }, 300);
+      }
     })();
   </script>
 </body>
