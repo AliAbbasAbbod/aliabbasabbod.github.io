@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aliabbas.testerexchange",
+      "sha256_cert_fingerprints": [
+        "98:80:51:50:58:36:D9:45:CA:C8:3B:48:04:63:9A:7B:5E:5F:5C:41:20:DE:01:94:DC:FD:E8:6F:E5:2E:BB:10",
+        "4E:C6:B8:F7:5D:84:84:C7:DE:67:9A:E1:14:F8:B6:1B:4D:9C:F8:14:B3:47:C6:B4:A6:B9:44:32:D2:A4:1F:6A"
+      ]
+    }
+  }
+]
