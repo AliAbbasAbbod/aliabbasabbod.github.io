@@ -1,0 +1,3 @@
+# GitHub Pages (Jekyll) يتجاهل المجلدات التي تبدأ بنقطة.
+# هذا السطر يُبقي ملف التحقق /.well-known/assetlinks.json منشورًا.
+include: [".well-known"]
