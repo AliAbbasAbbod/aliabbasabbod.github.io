@@ -1,1 +1,485 @@
-
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal website of Dr. Ali Abbas Abbod, computer science researcher and Android app developer. Explore his apps, CV and research profiles.">
+  <meta name="theme-color" content="#102e35">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Ali Abbas Abbod | Researcher &amp; App Developer">
+  <meta property="og:description" content="11 Arabic Android apps for education, public services, productivity and family life, plus CV and research profiles.">
+  <meta property="og:url" content="https://aliabbasabbod.github.io/en/">
+  <meta property="og:image" content="https://aliabbasabbod.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ali Abbas Abbod, computer science researcher and Android app developer">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="ar" href="https://aliabbasabbod.github.io/">
+  <link rel="alternate" hreflang="en" href="https://aliabbasabbod.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://aliabbasabbod.github.io/">
+  <link rel="canonical" href="https://aliabbasabbod.github.io/en/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23102e35'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='bold' fill='%23badbcd' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@500;700&display=swap">
+  <title>Ali Abbas Abbod | Researcher &amp; App Developer</title>
+  <style>
+    :root{color-scheme:light;--bg:#f6f7f3;--surface:#fff;--text:#172d32;--muted:#5e7072;--line:#dce5df;--accent:#176c60;--accent-light:#e4f1ea;--hero:#102e35;--hero-muted:#c1d5d0;--shadow:0 12px 35px rgba(22,51,48,.05)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}body{margin:0;background:var(--bg);color:var(--text);font-family:'IBM Plex Sans',Arial,sans-serif;line-height:1.65}a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid #e8ad55;outline-offset:4px}.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}.skip{position:absolute;top:-100px;right:20px;background:#fff;color:#102e35;padding:8px;z-index:2}.skip:focus{top:10px}header{background:var(--hero);color:#fff}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;border-bottom:1px solid #ffffff24}.brand{font-weight:bold;text-decoration:none;line-height:1.4}.brand small{display:block;color:#a8c6bd;font-size:11px;letter-spacing:.08em}.nav-links{display:flex;align-items:center;gap:24px;flex-wrap:wrap}.nav-links a{font-size:14px;text-decoration:none;color:#dfebe7}.nav-links a:hover{color:#fff;text-decoration:underline}.theme{font:inherit;font-size:13px;color:#fff;background:transparent;border:1px solid #ffffff66;border-radius:999px;padding:6px 14px;cursor:pointer}.hero{display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px;padding:86px 0 90px}.eyebrow,.section-label{font-size:13px;font-weight:bold;letter-spacing:.04em}.eyebrow{color:#a7d7bd}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.45;margin:16px 0}.hero p{max-width:680px;color:var(--hero-muted);font-size:18px;margin:0}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:9px 22px;border-radius:9px;font-weight:bold;text-decoration:none;font-size:14px}.button-primary{background:#d5ecdc;color:#173c35}.button-outline{border:1px solid #ffffff70;color:#fff}.hero-mark{display:grid;place-items:center;width:170px;height:170px;border:1px solid #ffffff36;border-radius:50%;color:#badbcd;font-size:48px;font-weight:bold;direction:ltr;box-shadow:0 0 0 20px #ffffff08}.section{padding:80px 0}.section-label{color:var(--accent);margin:0 0 8px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-heading h2,.about h2,.contact h2{font-size:clamp(26px,3vw,34px);line-height:1.5;margin:0}.section-heading p,.about p,.contact p{color:var(--muted);margin:8px 0 0}.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.app{display:flex;flex-direction:column;min-height:265px;padding:26px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}.app-top{display:flex;align-items:center;justify-content:space-between}.symbol{display:grid;place-items:center;width:48px;height:48px;background:var(--accent-light);border-radius:12px;font-size:23px}.app-number{color:var(--muted);font-size:12px;direction:ltr}.app h3{font-size:19px;margin:20px 0 8px}.app p{color:var(--muted);font-size:14px;margin:0 0 22px}.actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:auto}.actions a{color:var(--accent);font-size:13px;font-weight:bold}.about{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;padding:38px;border:1px solid var(--line);background:var(--surface);border-radius:16px;box-shadow:var(--shadow)}.about-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-content:center}.about-links a{padding:13px 15px;border:1px solid var(--line);border-radius:9px;text-decoration:none;font-weight:bold;font-size:14px}.about-links a:hover{border-color:var(--accent);color:var(--accent)}.contact{display:flex;justify-content:space-between;align-items:center;gap:25px;border-top:1px solid var(--line)}.contact .button{background:var(--accent);color:#fff}.contact a:not(.button){color:var(--accent)}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}body.dark{color-scheme:dark;--bg:#102127;--surface:#172e33;--text:#ecf4ef;--muted:#b0c5bd;--line:#345049;--accent:#a9dfbf;--accent-light:#29483e;--shadow:none}body.dark .contact .button{color:#102e35}body.dark .about-links a:hover{color:#d5ecdc}@media(max-width:850px){.apps{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-mark{width:125px;height:125px;font-size:36px}.about{gap:25px}}@media(max-width:600px){.wrap{width:calc(100% - 32px)}.nav{align-items:flex-start;flex-direction:column;gap:16px}.nav-links{gap:15px}.hero{padding:55px 0 65px;display:block}.hero-mark{display:none}.hero p{font-size:16px}.section{padding:55px 0}.section-heading,.contact{align-items:flex-start;flex-direction:column}.apps,.about{grid-template-columns:1fr}.app{min-height:0}.about{padding:25px}.about-links{margin-top:5px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    .nav{padding:16px 0}
+    .hero{padding:42px 0 46px;gap:28px;align-items:center}
+    .hero h1{font-size:clamp(30px,4vw,44px);line-height:1.4;margin:10px 0 14px}
+    .hero p{font-size:16px;max-width:650px;line-height:1.85}
+    .hero-actions{margin-top:20px;gap:10px}
+    .hero-mark{width:125px;height:125px;font-size:36px;box-shadow:0 0 0 12px #ffffff08}
+    @media(max-width:600px){.hero{padding:30px 0 34px}.hero h1{font-size:30px}.hero p{font-size:15px}.hero-actions{margin-top:18px}}
+    /* Refined cards; retain the original grid, spacing and card dimensions. */
+    .app{position:relative;overflow:hidden;transition:border-color .2s,box-shadow .2s;background:linear-gradient(145deg,var(--surface) 75%,var(--accent-light));}
+    .app::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--accent);opacity:.65}
+    .app:hover{border-color:var(--accent);box-shadow:0 14px 32px #102e3510}
+    .symbol{border:1px solid var(--line);box-shadow:inset 0 1px 0 #ffffff40;color:var(--accent)}
+    .symbol svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .app-number{font-variant-numeric:tabular-nums;letter-spacing:.12em;opacity:.7}
+    .app h3{line-height:1.65;letter-spacing:-.025em}
+    .actions{gap:10px;align-items:stretch}
+    .actions a{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;line-height:1.6;transition:background .2s,border-color .2s,box-shadow .2s}
+    .actions a:hover{background:var(--accent-light);border-color:var(--accent)}
+    .actions a[href*="/store/apps/"]{width:100%;color:#fff;background:linear-gradient(120deg,#176c60,#104f48);border-color:#176c60;box-shadow:0 4px 10px #104f481a}
+    .actions a[href*="/store/apps/"]::before{content:"";flex:0 0 21px;width:21px;height:23px;background:conic-gradient(from 0deg at 45% 50%,#ffd34e 0deg 90deg,#f76868 90deg 180deg,#51c9f0 180deg 270deg,#67df9d 270deg);clip-path:polygon(0 0,100% 50%,0 100%)}
+    .actions a[href*="/store/apps/"]:hover{background:linear-gradient(120deg,#1b7e70,#176056);border-color:#1b7e70;box-shadow:0 6px 16px #104f482b}
+    body.dark .actions a[href*="/store/apps/"]{background:linear-gradient(120deg,#225f53,#194c44);border-color:#438776;box-shadow:none}
+    body.dark .actions a[href*="/store/apps/"]:hover{background:linear-gradient(120deg,#2b7364,#225f53);border-color:#a9dfbf}
+    .about{position:relative;overflow:hidden;grid-template-columns:1fr 1fr;gap:36px;padding:36px;background:var(--surface);border-radius:20px;align-items:start}
+    .about::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--line),var(--accent))}
+    .about-intro{align-self:start;padding:8px 0}
+    .about h2{font-size:clamp(24px,2.7vw,30px);margin:16px 0;max-width:360px}
+    .about .section-label{display:inline-flex;margin:0;padding:3px 12px;border-radius:6px;background:var(--accent-light);color:var(--accent);font-size:12px}
+    .about-intro>p:not(.section-label){font-size:15px;line-height:2.1;margin:16px 0 0;max-width:490px}
+    .profile-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+    .profile-tags span{font-size:12px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--bg)}
+    .about-resources{min-width:0;padding:24px;background:var(--bg);border:1px solid var(--line);border-radius:14px}
+    .resource-label{font-size:14px;font-weight:bold;margin:0 0 16px;color:var(--text)}
+    .about-links{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-content:start}
+    .about-links a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;padding:12px 10px;font-size:12px;background:var(--surface);transition:border-color .2s,background .2s}
+    .about-links .cv-link{grid-column:1/-1;padding:14px;color:var(--accent);background:var(--accent-light);border-color:var(--line);font-size:14px}
+    .resource-name{display:flex;align-items:center;gap:10px}
+    .resource-icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+    .about-links a:hover{background:var(--accent-light)}
+    .link-arrow{color:var(--accent);font-weight:normal}
+    .about-contact{scroll-margin-top:24px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+    .about-contact h3{font-size:15px;margin:0 0 4px}
+    .section{padding:40px 0}
+    #about{padding-bottom:0}
+    .apps{gap:14px}
+    footer{padding:12px 0 6px;background:var(--surface);scroll-margin-top:24px}
+    footer .footer-content{display:block}
+    .footer-contact{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:8px}
+    .footer-contact h2{font-size:17px;color:var(--text);margin:0;line-height:1.5}
+    .footer-contact p{margin:2px 0 0;color:var(--muted);font-size:12px}
+    .footer-contact .email-link{max-width:100%;padding:7px 10px;font-size:13px}
+    .footer-copyright{padding-top:5px;border-top:1px solid var(--line);font-size:11px;text-align:center}
+    .visits::before{content:"·";margin:0 8px;opacity:.6}
+    .visits[hidden]{display:none}
+    @media(max-width:600px){.section{padding:28px 0}.footer-contact{align-items:flex-start;flex-direction:column;gap:8px}.footer-contact .email-link{font-size:12px;padding:5px 8px}}
+    .about-contact p{font-size:13px;margin:0 0 10px}
+    .email-link{display:flex;align-items:center;justify-content:space-between;gap:10px;direction:ltr;text-decoration:none;color:var(--accent);font-size:clamp(12px,2.8vw,14px);font-weight:bold;padding:13px;border:1px solid var(--line);border-radius:9px;background:var(--surface)}
+    .email-link bdi{overflow-wrap:anywhere}
+    .email-link:hover{border-color:var(--accent);background:var(--accent-light)}
+    @media(max-width:850px){.about{grid-template-columns:1fr;gap:24px}.about h2,.about-intro>p:not(.section-label){max-width:none}}
+    @media(max-width:600px){.about{padding:24px;gap:24px}.about-resources{padding:16px}.about-links{margin:0;gap:8px}.about-links a{padding:10px 8px;font-size:11px}.email-link{gap:6px;font-size:12px}}
+    @media(prefers-reduced-motion:reduce){.app,.about-links a,.actions a{transition:none}}
+    /* Real app icons inside the symbol tile. */
+    .symbol{overflow:hidden;padding:0;background:none;border:0;box-shadow:0 2px 6px #102e3518}
+    .symbol img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+    body.dark .symbol{box-shadow:0 0 0 1px #ffffff14}
+    /* Language dropdown. The list is fixed-positioned so the scrollable bar never clips it. */
+    .lang-menu{flex:0 0 auto}
+    .body-actions .lang-btn{margin:0;gap:7px}
+    .lang-chevron{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s;opacity:.7}
+    .lang-btn[aria-expanded="true"] .lang-chevron{transform:rotate(180deg)}
+    .lang-list{position:fixed;z-index:50;min-width:190px;margin:0;padding:6px;list-style:none;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 34px #102e3526;animation:lang-in .14s ease-out}
+    .lang-list[hidden]{display:none}
+    .lang-list a{display:flex;align-items:center;gap:10px;min-height:42px;padding:7px 11px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:500}
+    .lang-list a:hover,.lang-list a:focus-visible{background:var(--accent-light);color:var(--accent);outline:none}
+    .lang-list a[aria-current]{font-weight:bold;color:var(--accent)}
+    .lang-name{flex:1}
+    .lang-code{font-size:11px;letter-spacing:.08em;color:var(--muted);direction:ltr}
+    .lang-check{width:16px;height:16px;flex:0 0 16px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;visibility:hidden}
+    .lang-list a[aria-current] .lang-check{visibility:visible}
+    .lang-list a[lang="ar"]{font-family:'IBM Plex Sans Arabic',Tahoma,Arial,sans-serif}
+    .lang-list a[lang="en"]{font-family:'IBM Plex Sans',Arial,sans-serif}
+    body.dark .lang-list{box-shadow:0 14px 34px #00000059}
+    /* Mobile: keep the language button pinned at the end of the scrolling bar. */
+    @media(max-width:600px){.body-actions .lang-menu{position:sticky;inset-inline-end:0;z-index:2;background:inherit;padding-inline-start:5px;margin-inline-start:auto;box-shadow:8px 0 10px -8px #102e3533}html[dir="ltr"] .body-actions .lang-menu{box-shadow:-8px 0 10px -8px #102e3533}}
+    @keyframes lang-in{from{opacity:0;transform:translateY(-4px)}}
+    @media(prefers-reduced-motion:reduce){.lang-list{animation:none}.lang-chevron{transition:none}}
+    /* Proposed apps list. */
+    .ideas-section{padding-top:0}
+    .ideas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .idea{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border:1px dashed var(--line);border-radius:12px;background:var(--surface)}
+    .idea-num{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent-light);color:var(--accent);font-size:12px;font-weight:bold;direction:ltr;font-variant-numeric:tabular-nums}
+    .idea h3{font-size:16px;line-height:1.6;margin:4px 0 2px}
+    .idea p{color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+    @media(max-width:850px){.ideas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.ideas{grid-template-columns:1fr;gap:9px}.idea{padding:13px 14px}}
+    /* Category filters, status labels and new-app badges. */
+    .filters{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 22px}
+    .filters button{font:inherit;font-size:13px;font-weight:bold;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 15px;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+    .filters button:hover{border-color:var(--accent);color:var(--accent)}
+    .filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+    body.dark .filters button[aria-pressed="true"]{color:#102e35}
+    .filters .count{font-size:11px;opacity:.75;font-variant-numeric:tabular-nums}
+    .app[hidden]{display:none}
+    .app-top{gap:8px}
+    .app-number{margin-inline-start:auto}
+    .badge-new{font-size:11px;font-weight:bold;line-height:1.6;padding:1px 9px;border-radius:999px;background:#fbe9c8;color:#7a4a05}
+    body.dark .badge-new{background:#5b4419;color:#ffe2ab}
+    .soon{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:46px;padding:10px 14px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-size:13px;font-weight:bold}
+    @media(prefers-reduced-motion:reduce){.filters button{transition:none}}
+    /* Mobile layout: improve tap targets, reading rhythm and compact screens. */
+    @media(max-width:600px){
+      .wrap{width:calc(100% - 28px)}
+      .nav{gap:12px;padding:13px 0}
+      .nav-links{width:100%;gap:8px 16px}
+      .nav-links a,.theme{min-height:40px;display:inline-flex;align-items:center}
+      .theme{padding:5px 12px}
+      .hero{padding:28px 0 30px}
+      .hero h1{font-size:clamp(27px,8vw,32px);line-height:1.45}
+      .hero p{font-size:15px;line-height:1.9}
+      .hero-actions{display:grid;grid-template-columns:1fr;gap:9px}
+      .hero-actions .button{width:100%;min-height:48px}
+      .section{padding:30px 0}
+      .section-heading{margin-bottom:18px;gap:8px}
+      .section-heading h2{font-size:25px;line-height:1.5}
+      .section-heading p{font-size:14px;line-height:1.8}
+      .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0 0 16px}
+      .filters button{min-height:42px;padding:6px 8px;font-size:12px;line-height:1.5}
+      .apps{grid-template-columns:1fr;gap:12px}
+      .app{padding:19px;border-radius:13px}
+      .app-top{min-height:42px}
+      .symbol{width:44px;height:44px}
+      .app h3{font-size:18px;margin:13px 0 5px;line-height:1.55}
+      .app p{font-size:14px;line-height:1.9;margin-bottom:16px}
+      .actions a[href*="/store/apps/"],.soon{min-height:48px;font-size:14px}
+      .about{padding:20px;gap:20px}
+      .about h2{font-size:24px}
+      .about-resources{padding:13px}
+      .about-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .about-links a{min-height:44px}
+      .about-links .cv-link{grid-column:1/-1}
+      .footer-contact .email-link{min-height:42px}
+    }
+    @media(max-width:360px){
+      .nav-links{gap:6px 11px}
+      .nav-links a{font-size:12px}
+      .filters{grid-template-columns:1fr 1fr}
+      .filters button{font-size:11px;padding-inline:5px}
+      .app{padding:16px}
+      .about-links{grid-template-columns:1fr 1fr}
+    }
+    /* Subtle section color and dividers keep the page lively without adding clutter. */
+    body{background-image:radial-gradient(ellipse at 100% 5%,rgba(23,108,96,.07),transparent 34%),radial-gradient(ellipse at 0 58%,rgba(23,108,96,.045),transparent 30%)}
+    body.dark{background-image:radial-gradient(ellipse at 100% 5%,rgba(169,223,191,.07),transparent 34%),radial-gradient(ellipse at 0 58%,rgba(169,223,191,.04),transparent 30%)}
+    #apps{position:relative}
+    #apps::before{content:"";position:absolute;top:0;left:50%;width:min(1120px,calc(100% - 40px));height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,var(--line) 18%,var(--accent) 50%,var(--line) 82%,transparent);opacity:.55}
+    header{background-image:radial-gradient(ellipse at 8% 0%,rgba(169,223,191,.13),transparent 36%),linear-gradient(135deg,#102e35,#153e40)}
+    .about{background:linear-gradient(145deg,var(--surface),var(--surface) 66%,var(--accent-light));border-color:var(--line);box-shadow:0 18px 48px rgba(22,51,48,.07)}
+    .about-resources{background:linear-gradient(145deg,var(--bg),var(--surface));box-shadow:inset 0 1px 0 #ffffff70}
+    .about-links a{box-shadow:0 2px 8px rgba(22,51,48,.035)}
+    .about-links .cv-link{box-shadow:0 6px 16px rgba(23,108,96,.08)}
+    .footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:10px 0 12px}
+    .footer-links a{min-width:80px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--accent);text-align:center;text-decoration:none;font-size:12px;font-weight:bold;transition:background .2s,border-color .2s}
+    .footer-links a:hover{background:var(--accent-light);border-color:var(--accent)}
+    .footer-copyright{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap}
+    body.dark .about,body.dark .about-resources{box-shadow:none}
+    @media(max-width:600px){.footer-links{gap:7px;padding:8px 0 10px}.footer-links a{flex:1;min-width:72px}.about{background:linear-gradient(145deg,var(--surface),var(--accent-light))}}
+    .about-resources{align-self:center;padding:10px 0;background:transparent;border:0;box-shadow:none}
+    .about-links{display:grid;grid-template-columns:1fr;gap:0}
+    .about-links .cv-link{max-width:360px}
+    .app.reveal-pending{opacity:0;transform:translateY(14px)}
+    .app.reveal-pending.is-visible{opacity:1;transform:translateY(0);transition:opacity .45s ease,transform .45s ease}
+    @media(prefers-reduced-motion:reduce){.app.reveal-pending,.app.reveal-pending.is-visible{opacity:1;transform:none;transition:none}}
+    img.hero-mark{display:block;width:clamp(112px,14vw,156px);height:auto;aspect-ratio:1;object-fit:cover;border:3px solid #ffffff55;border-radius:30px;box-shadow:0 14px 34px #0003}
+    .hero h1{white-space:nowrap;font-size:clamp(22px,3.5vw,40px)}
+    #apps-title{white-space:nowrap;font-size:clamp(19px,2.5vw,30px)}
+    .about{grid-template-columns:1fr}
+    .hero-actions .theme{min-height:48px;padding:9px 18px;font-weight:bold}
+    .eyebrow span{display:inline-block;margin-inline-start:5px;opacity:.82}
+    .body-actions{display:flex;align-items:center;gap:10px;padding:16px 0 2px}
+    .body-actions .button{min-height:46px}
+    .body-actions .button-outline{border-color:var(--line);color:var(--text)}
+    .body-actions .theme{min-height:46px;color:var(--text);border-color:var(--line);font-weight:bold}
+    @media(max-width:600px){.hero{position:relative;padding-top:124px}.hero img.hero-mark{position:absolute;display:block;top:18px;inset-inline-start:0;width:92px;height:92px;margin:0;border-radius:24px}.body-actions{display:grid;grid-template-columns:1fr;gap:8px;padding-top:12px}.body-actions .button,.body-actions .theme{width:100%;min-height:48px}}
+    #apps,#contact{scroll-margin-top:64px}
+    .body-actions{position:relative;display:flex;flex-wrap:nowrap;align-items:center;gap:8px;margin:0 0 4px;padding:8px 10px;overflow-x:auto;scrollbar-width:none;background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:0 0 15px 15px;box-shadow:0 8px 24px rgba(22,51,48,.08)}
+    .body-actions::-webkit-scrollbar{display:none}
+    .home-link{width:44px;min-width:44px;padding:0!important}
+    .home-icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .body-actions .button-outline{white-space:nowrap}
+    .body-actions .button,.body-actions .theme{min-height:44px;border-radius:10px}
+    .body-actions .theme{margin-inline-start:auto;background:var(--surface);display:inline-flex;align-items:center;justify-content:center;gap:8px}
+    .body-actions .bar-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 12px;border-radius:9px;color:var(--text);text-decoration:none;font-size:13px;font-weight:bold;white-space:nowrap;transition:background .2s,color .2s}
+    .body-actions .bar-link:hover{background:var(--accent-light);color:var(--accent)}
+    .theme-icon{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 18px}
+    .theme-icon .icon-sun{display:none}
+    body.dark .theme-icon .icon-moon{display:none}
+    body.dark .theme-icon .icon-sun{display:block}
+    body.dark .body-actions{box-shadow:none}
+    @media(max-width:600px){.body-actions{position:relative;display:flex;gap:5px;margin-top:0;padding:6px}.body-actions .button,.body-actions .bar-link,.body-actions .theme{width:auto;min-width:max-content;min-height:42px;padding-inline:8px;font-size:12px;flex:0 0 auto}.body-actions .home-link{width:42px;min-width:42px;padding:0}.body-actions .bar-link{background:var(--bg);border:1px solid var(--line)}.body-actions .theme{margin:0}}
+    .skip{z-index:120}
+    .body-actions.wrap{position:relative;top:auto;left:auto;transform:none;z-index:1;width:min(1120px,calc(100% - 32px));margin:0 auto 4px;background:rgba(16,46,53,.97);border:1px solid #ffffff30;border-top:0;border-radius:0 0 14px 14px;box-shadow:0 8px 24px rgba(0,0,0,.16);color:#fff}
+    .body-actions .bar-link{color:#ecf4ef}
+    .body-actions .bar-link:hover{background:#ffffff16;color:#fff}
+    .body-actions .button-outline{color:#fff;border-color:#ffffff70}
+    .body-actions .theme{margin-inline-start:auto;color:#fff;border-color:#ffffff70;background:transparent}
+    @media(max-width:600px){.body-actions.wrap{position:relative;top:auto;margin:0 auto 4px}.body-actions .bar-link{background:transparent;border-color:#ffffff30;color:#ecf4ef}}
+    @media(hover:hover){a:hover,button:hover{filter:drop-shadow(0 0 7px rgba(23,108,96,.22))}body.dark a:hover,body.dark button:hover{filter:drop-shadow(0 0 7px rgba(169,223,191,.2))}}
+    .body-actions.wrap{background:var(--surface);border-color:var(--line)}
+    .body-actions .bar-link{color:var(--text);border-color:var(--line)}
+    .body-actions .bar-link:hover{background:var(--accent-light);color:var(--accent)}
+    .body-actions .button-outline{color:var(--text);border-color:var(--line)}
+    .body-actions .theme{color:var(--text);border-color:var(--line);background:var(--surface)}
+    /* ===== Design refresh: hero pattern, stats, photo halo, category colors, card hover ===== */
+    header{position:relative;overflow:hidden;isolation:isolate}
+    header::before,footer::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='18' y='18' width='28' height='28'/%3E%3Crect x='18' y='18' width='28' height='28' transform='rotate(45 32 32)'/%3E%3Cpath d='M0 0l18 18M64 0L46 18M0 64l18-18M64 64L46 46'/%3E%3C/g%3E%3C/svg%3E");background-size:64px 64px;opacity:.06;-webkit-mask-image:linear-gradient(to bottom,#000 10%,transparent 100%);mask-image:linear-gradient(to bottom,#000 10%,transparent 100%)}
+    header::after{content:"";position:absolute;z-index:-1;pointer-events:none;top:-120px;inset-inline-end:-80px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(169,223,191,.22),transparent 65%)}
+    img.hero-mark{padding:4px;border:0;background:linear-gradient(140deg,#a9dfbf,#e8c27a 55%,#6fbf9c);box-shadow:0 0 0 9px rgba(169,223,191,.08),0 0 55px rgba(169,223,191,.28),0 16px 36px rgba(0,0,0,.28)}
+    .hero-stats{display:flex;flex-wrap:wrap;gap:12px 0;margin:24px 0 0;padding:0;list-style:none}
+    .hero-stats li{display:flex;flex-direction:column;padding-inline:22px;border-inline-start:1px solid #ffffff2e;line-height:1.35}
+    .hero-stats li:first-child{padding-inline-start:0;border-inline-start:0}
+    .hero-stats strong{font-size:clamp(20px,2.4vw,27px);color:#fff;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+    .hero-stats span{font-size:12.5px;color:var(--hero-muted)}
+    @media(max-width:600px){.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px}.hero-stats li{padding-inline:10px}.hero-stats span{font-size:11px}}
+    /* Category colors: one hue per category, readable on light and dark surfaces. */
+    [data-cat="edu"],[data-filter="edu"]{--cat:#2f63b8}
+    [data-cat="service"],[data-filter="service"]{--cat:#157a5e}
+    [data-cat="work"],[data-filter="work"]{--cat:#6d4fb8}
+    [data-cat="family"],[data-filter="family"]{--cat:#a8561a}
+    [data-filter="all"]{--cat:var(--accent)}
+    body.dark [data-cat="edu"],body.dark [data-filter="edu"]{--cat:#8fb4f0}
+    body.dark [data-cat="service"],body.dark [data-filter="service"]{--cat:#7fd3b0}
+    body.dark [data-cat="work"],body.dark [data-filter="work"]{--cat:#bba5f2}
+    body.dark [data-cat="family"],body.dark [data-filter="family"]{--cat:#f2b27c}
+    .app::before{background:var(--cat);opacity:1;height:4px}
+    .app{background:linear-gradient(150deg,var(--surface) 70%,color-mix(in srgb,var(--cat) 9%,var(--surface)))}
+    .filters button:not([data-filter="all"])::before{content:"";display:inline-block;width:8px;height:8px;margin-inline-end:7px;border-radius:50%;background:var(--cat);vertical-align:middle}
+    .filters button:hover{border-color:var(--cat);color:var(--cat)}
+    .filters button[aria-pressed="true"]{background:var(--cat);border-color:var(--cat);color:#fff}
+    .filters button[aria-pressed="true"]::before{background:currentColor}
+    body.dark .filters button[aria-pressed="true"]{color:#102127}
+    /* Card hover: lift (via `translate`, so it never fights the scroll-reveal `transform`) and icon zoom. */
+    .app,.app.reveal-pending.is-visible{transition:opacity .45s ease,transform .45s ease,translate .25s ease,border-color .2s,box-shadow .25s}
+    .app:hover{translate:0 -5px;border-color:var(--cat);box-shadow:0 18px 38px color-mix(in srgb,var(--cat) 18%,transparent)}
+    .symbol img{transition:transform .3s ease}
+    .app:hover .symbol img{transform:scale(1.09)}
+    body.dark .app:hover{box-shadow:0 18px 38px #0006}
+    @media(prefers-reduced-motion:reduce){.app:hover{translate:none}.app:hover .symbol img{transform:none}}
+    /* Gradient highlight on the key words of the headline (starts at the reading direction's start). */
+    .hero h1 .hl{background-image:linear-gradient(90deg,#a9dfbf,#e8c27a);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-block:.08em}
+    html[dir="rtl"] .hero h1 .hl{background-image:linear-gradient(270deg,#a9dfbf,#e8c27a)}
+    @media(forced-colors:active){.hero h1 .hl{color:CanvasText;background:none}}
+    /* Dark footer that mirrors the hero: same gradient, same pattern (fading upward), light text. */
+    footer{position:relative;overflow:hidden;isolation:isolate;margin-top:40px;padding:34px 0 14px;border-top:0;color:#b9d2c8;background:radial-gradient(ellipse at 92% 100%,rgba(169,223,191,.14),transparent 40%),linear-gradient(135deg,#153e40,#102e35)}
+    footer::after{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,transparent,#a9dfbf 30%,#e8c27a 70%,transparent);opacity:.7}
+    footer::before{-webkit-mask-image:linear-gradient(to top,#000 10%,transparent 100%);mask-image:linear-gradient(to top,#000 10%,transparent 100%)}
+    footer .footer-contact{padding-bottom:18px}
+    footer .footer-contact h2{font-size:clamp(20px,2.4vw,26px);color:#fff}
+    footer .footer-contact p{font-size:13.5px;color:#b9d2c8}
+    footer .email-link,body.dark footer .email-link{color:#fff;background:#ffffff10;border-color:#ffffff38;padding:11px 16px}
+    footer .email-link:hover,body.dark footer .email-link:hover{background:#ffffff1f;border-color:#a9dfbf;color:#fff}
+    footer .footer-links{padding:6px 0 18px}
+    footer .footer-links a,body.dark footer .footer-links a{background:#ffffff0d;border-color:#ffffff30;color:#dff0e8}
+    footer .footer-links a:hover,body.dark footer .footer-links a:hover{background:#a9dfbf;border-color:#a9dfbf;color:#102e35}
+    footer .footer-copyright{border-top-color:#ffffff1f;padding-top:12px;color:#9dbbb0}
+    body.dark footer{background:radial-gradient(ellipse at 92% 100%,rgba(169,223,191,.1),transparent 40%),linear-gradient(135deg,#0f2a2f,#0b1f24)}
+    @media(max-width:600px){footer{margin-top:24px;padding-top:26px}footer .footer-contact{padding-bottom:14px}}
+    /* Research section. */
+    #research{scroll-margin-top:64px}
+    .research-areas{display:flex;flex-wrap:wrap;gap:8px;margin:-10px 0 22px;padding:0;list-style:none}
+    .research-areas li{padding:4px 13px;border-radius:999px;background:var(--accent-light);color:var(--accent);font-size:12.5px;font-weight:bold}
+    .papers{display:grid;gap:12px;margin:0;padding:0;list-style:none;counter-reset:none}
+    .paper{position:relative;display:grid;grid-template-columns:76px 1fr;gap:20px;padding:22px 24px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);transition:translate .25s ease,border-color .2s,box-shadow .25s}
+    .paper::before{content:"";position:absolute;inset-block:18px;inset-inline-start:0;width:3px;border-radius:3px;background:var(--pc)}
+    .paper-j{--pc:#2f63b8}.paper-c{--pc:#a8561a}
+    body.dark .paper-j{--pc:#8fb4f0}body.dark .paper-c{--pc:#f2b27c}
+    .paper:hover{translate:0 -3px;border-color:var(--pc);box-shadow:0 14px 30px color-mix(in srgb,var(--pc) 15%,transparent)}
+    .paper-year{font-size:22px;font-weight:bold;color:var(--text);font-variant-numeric:tabular-nums;line-height:1.3;padding-top:2px}
+    .paper-type{display:inline-block;font-size:11.5px;font-weight:bold;color:var(--pc);background:color-mix(in srgb,var(--pc) 11%,transparent);padding:1px 10px;border-radius:999px}
+    .paper-title{margin:8px 0 2px;font-size:17px;line-height:1.55;font-family:'IBM Plex Sans',Arial,sans-serif}
+    html[dir="rtl"] .paper-title,html[dir="rtl"] .paper-venue{text-align:right}
+    .paper-tr{margin:2px 0 4px;color:var(--text);opacity:.8;font-size:14px;line-height:1.75}
+    .paper-venue{margin:2px 0 12px;color:var(--muted);font-size:13px;font-style:italic;font-family:'IBM Plex Sans',Arial,sans-serif}
+    .paper-link{display:inline-flex;align-items:center;gap:5px;color:var(--accent);font-size:13px;font-weight:bold;text-decoration:none}
+    .paper-link:hover{text-decoration:underline}
+    .paper-link svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    html[dir="rtl"] .paper-link svg{transform:scaleX(-1)}
+    @media(max-width:600px){.paper{grid-template-columns:1fr;gap:4px;padding:16px 17px}.paper-year{font-size:15px;color:var(--muted)}.paper-title{font-size:15.5px}.research-areas{margin-top:-4px}}
+    @media(prefers-reduced-motion:reduce){.paper:hover{translate:none}}
+  </style>
+</head>
+<body>
+  <script>
+    (function(){var d=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;try{var s=localStorage.getItem('ali-theme');if(s==='dark'||s==='light')d=s==='dark';}catch(e){}if(d)document.body.classList.add('dark');})();
+  </script>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <div class="hero" id="top">
+        <div>
+          <h1>Ideas and solutions that <span class="hl">serve people</span></h1>
+          <p>I am Ali Abbas Abbod, PhD in Computer Science, with experience in teaching, app development and scientific research. I turn knowledge into practical solutions for education, productivity and community service.</p>
+          <ul class="hero-stats" aria-label="At a glance"><li><strong data-stat="apps">11</strong><span>apps on Google Play</span></li><li><strong data-stat="papers">5</strong><span>published papers</span></li><li><strong>PhD</strong><span>in Computer Science</span></li></ul>
+        </div>
+        <img class="hero-mark" src="../ali.jpg" alt="Ali Abbas Abbod" width="280" height="280" fetchpriority="high">
+      </div>
+    </div>
+  </header>
+  <nav class="body-actions wrap" aria-label="Quick links"><a class="button button-primary home-link" href="#top" aria-label="Home" title="Home"><svg class="home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1Z"/></svg></a><a class="bar-link" href="#apps">Apps</a><a class="bar-link" href="#research">Research</a><a class="bar-link" href="#contact">Contact</a><a class="button button-outline" href="../AliCV-2026-Ar.pdf">View CV (Arabic)</a><button class="theme" id="theme" type="button" aria-label="Enable dark mode" aria-pressed="false" hidden><svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g class="icon-moon"><path d="M20.1 14.9A8.2 8.2 0 0 1 9.1 3.9a8.4 8.4 0 1 0 11 11Z"/></g><g class="icon-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></g></svg><span class="theme-label">Dark mode</span></button><div class="lang-menu" id="lang-menu" hidden><button class="theme lang-btn" id="lang-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="lang-list" aria-label="Choose language: English"><svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg><span>English</span><svg class="lang-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button><ul class="lang-list" id="lang-list" role="menu" aria-label="Choose language" hidden><li role="none"><a role="menuitem" href="../" hreflang="ar" lang="ar"><svg class="lang-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span class="lang-name">العربية</span><span class="lang-code">AR</span></a></li><li role="none"><a role="menuitem" href="./" hreflang="en" lang="en" aria-current="page"><svg class="lang-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span class="lang-name">English</span><span class="lang-code">EN</span></a></li></ul></div><noscript><a class="bar-link" href="../" hreflang="ar" lang="ar">العربية</a></noscript></nav>
+  <main id="main" class="wrap">
+    <section class="section" id="apps" aria-labelledby="apps-title">
+      <div class="section-heading"><div><h2 id="apps-title">Practical apps for an easier life</h2></div></div>
+      <div class="filters" id="filters" role="group" aria-label="Filter apps by category" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All <span class="count"></span></button>
+        <button type="button" data-filter="edu" aria-pressed="false">Education <span class="count"></span></button>
+        <button type="button" data-filter="service" aria-pressed="false">Services &amp; Community <span class="count"></span></button>
+        <button type="button" data-filter="work" aria-pressed="false">Productivity &amp; Work <span class="count"></span></button>
+        <button type="button" data-filter="family" aria-pressed="false">Family &amp; Home <span class="count"></span></button>
+      </div>
+      <div class="apps" id="apps-list">
+        <article class="app" data-cat="service"><div class="app-top"><span class="symbol"><img src="../icons/dhiqar-doctors.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">01</span></div><h3>Dhi Qar Doctors</h3><p>A directory of doctors and clinics in Dhi Qar Governorate, making clinic details and booking easy to find.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.ali.dhiqar_doctors">Get it on Google Play</a></div></article>
+        <article class="app" data-cat="edu"><div class="app-top"><span class="symbol"><img src="../icons/attendance-log.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">02</span></div><h3>Attendance &amp; Assessment Log</h3><p>Organize and track attendance and assessment records with ease.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.ali.attendance_log">Get it on Google Play</a></div></article>
+        <article class="app" data-cat="edu"><div class="app-top"><span class="symbol"><img src="../icons/academic-promotion.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">03</span></div><h3>My Academic Promotion</h3><p>Helps academics calculate promotion points and organize their promotion requirements.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.academicpromotion">Get it on Google Play</a></div></article>
+        <article class="app" data-cat="work"><div class="app-top"><span class="symbol"><img src="../icons/daynote.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">04</span></div><h3>Day Note</h3><p>Capture notes and organize daily tasks and ideas in one place.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.daynote">Get it on Google Play</a></div></article>
+        <article class="app" data-cat="work"><div class="app-top"><span class="symbol"><img src="../icons/tester-exchange.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">05</span></div><h3>Tester Exchange</h3><p>Helps Android developers team up to find testers and collect feedback on their apps.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.testerexchange">Get it on Google Play</a></div></article>
+        <article class="app" data-cat="service"><div class="app-top"><span class="symbol"><img src="../icons/iraq-pension.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">06</span></div><h3>Iraq Pension Calculator</h3><p>Estimates your retirement pension from the data you enter. Results are indicative; the app is independent and not affiliated with any government body.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.iraqpension">Get it on Google Play</a></div></article>
+        <article class="app" data-cat="service"><div class="app-top"><span class="symbol"><img src="../icons/solar-energy.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">07</span></div><h3>Solar Energy</h3><p>Design a home solar system suited to Iraq's climate: calculate appliance load, get panel, battery and inverter suggestions, plus guides for installation, safety and troubleshooting.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.solar_energy">Get it on Google Play</a></div></article>
+        <article class="app" data-cat="edu"><div class="app-top"><span class="symbol"><img src="../icons/rushd.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">08</span><span class="badge-new">New</span></div><h3>Rushd</h3><p>A workspace for school counselors: student records, cases, interviews, absences and follow-ups in one place, with print-ready reports and encrypted backups.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.rushd">Get it on Google Play</a></div></article>
+        <article class="app" data-cat="family"><div class="app-top"><span class="symbol"><img src="../icons/family-record.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">09</span><span class="badge-new">New</span></div><h3>Family Record</h3><p>Build your family tree and document members and relationships, with birthday and occasion reminders, and share or merge records with relatives via encrypted copies.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.familyrecord">Get it on Google Play</a></div></article>
+        <article class="app" data-cat="work"><div class="app-top"><span class="symbol"><img src="../icons/jadeer.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">10</span><span class="badge-new">New</span></div><h3>Jadeer</h3><p>Create a professional CV from multiple templates, including an ATS-friendly one, with ready-made phrases by profession, live preview and instant export.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.jadeer">Get it on Google Play</a></div></article>
+        <article class="app" data-cat="family"><div class="app-top"><span class="symbol"><img src="../icons/shnoatbukh.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span><span class="app-number">11</span><span class="badge-new">New</span></div><h3>Shno Atbukh? <small lang="ar">(What should I cook?)</small></h3><p>Daily meal ideas and meal plans from Iraqi and Arab cuisine with step-by-step recipes, a shopping list and a reminder when it's time to start cooking.</p><div class="actions"><a href="https://play.google.com/store/apps/details?id=com.aliabbas.shnoatbukh">Get it on Google Play</a></div></article>
+      </div>
+    </section>
+    <section class="section ideas-section" id="ideas" aria-labelledby="ideas-title">
+      <div class="section-heading"><div><h2 id="ideas-title">Proposed apps</h2><p>Ideas being explored for upcoming apps</p></div></div>
+      <ol class="ideas">
+        <li class="idea"><span class="idea-num">01</span><div><h3>Vision Check Clinic</h3><p>Basic on-screen eye tests, such as visual acuity and color blindness.</p></div></li>
+        <li class="idea"><span class="idea-num">02</span><div><h3>My Will</h3><p>Write, organize and safely store your will, and share it with people you trust.</p></div></li>
+        <li class="idea"><span class="idea-num">03</span><div><h3>Medication Times</h3><p>Medication reminders, ideally showing a photo of the actual medicine with each reminder.</p></div></li>
+        <li class="idea"><span class="idea-num">04</span><div><h3>Petition Writer Forms</h3><p>Ready-made templates for official applications and petitions, ready to fill in and print.</p></div></li>
+        <li class="idea"><span class="idea-num">05</span><div><h3>IQ Test</h3><p>Structured tests to estimate IQ, with an explanation of the result.</p></div></li>
+        <li class="idea"><span class="idea-num">06</span><div><h3>Bubble Sheet Grader</h3><p>Grade bubble answer sheets with the phone camera and compile the results.</p></div></li>
+        <li class="idea"><span class="idea-num">07</span><div><h3>Smart Archive</h3><p>Smart document archiving: scan, auto-categorize and quickly search your files.</p></div></li>
+        <li class="idea"><span class="idea-num">08</span><div><h3>VPN</h3><p>A secure, encrypted connection to access websites blocked in your country and protect your privacy on public networks.</p></div></li>
+        <li class="idea"><span class="idea-num">09</span><div><h3>Smart Driving School</h3><p>Learn traffic rules and road signs and prepare for the driving license test.</p></div></li>
+      </ol>
+    </section>
+    <section class="section research-section" id="research" aria-labelledby="research-title">
+      <div class="section-heading"><div><h2 id="research-title">Research</h2><p>Peer-reviewed papers in scientific journals and conferences</p></div></div>
+      <ul class="research-areas" aria-label="Research areas"><li>Computer vision &amp; deep learning</li><li>Data mining</li><li>Internet of Things</li></ul>
+      <ol class="papers" id="papers" aria-label="Publications">
+        <li class="paper paper-j"><div class="paper-year">2025</div><div class="paper-body"><span class="paper-type">Journal article</span><h3 class="paper-title" lang="en" dir="ltr">Optimizing hyperparameters of YOLOv10 for arson detection using advanced optimization algorithms</h3><p class="paper-venue" lang="en" dir="ltr">PLOS One</p><a class="paper-link" href="https://doi.org/10.1371/journal.pone.0333374" target="_blank" rel="noopener">Read paper <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></li>
+        <li class="paper paper-j"><div class="paper-year">2025</div><div class="paper-body"><span class="paper-type">Journal article</span><h3 class="paper-title" lang="en" dir="ltr">Arson Event Detection Using YOLOv9</h3><p class="paper-venue" lang="en" dir="ltr">Journal of Soft Computing and Computer Applications</p><a class="paper-link" href="https://doi.org/10.70403/3008-1084.1016" target="_blank" rel="noopener">Read paper <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></li>
+        <li class="paper paper-c"><div class="paper-year">2025</div><div class="paper-body"><span class="paper-type">Conference paper</span><h3 class="paper-title" lang="en" dir="ltr">Analyzing User Behavior for Targeted Commercial Advertisements Using Apriori and K-Means Algorithms</h3><p class="paper-venue" lang="en" dir="ltr">AIP Conference Proceedings</p><a class="paper-link" href="https://doi.org/10.1063/5.0254607" target="_blank" rel="noopener">Read paper <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></li>
+        <li class="paper paper-j"><div class="paper-year">2021</div><div class="paper-body"><span class="paper-type">Journal article</span><h3 class="paper-title" lang="en" dir="ltr">Using Internet of Things Techniques to Measure Parameters of Oil Tanks</h3><p class="paper-venue" lang="en" dir="ltr">Journal of Petroleum Research and Studies</p><a class="paper-link" href="https://doi.org/10.52716/jprs.v11i1.437" target="_blank" rel="noopener">Read paper <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></li>
+        <li class="paper paper-c"><div class="paper-year">2018</div><div class="paper-body"><span class="paper-type">Conference paper</span><h3 class="paper-title" lang="en" dir="ltr">Design and Implementation of Wireless Controllers for Oil Tank Using Internet of Things Techniques</h3><p class="paper-venue" lang="en" dir="ltr">2018 1st Annual International Conference on Information and Sciences (AiCIS)</p><a class="paper-link" href="https://doi.org/10.1109/aicis.2018.00051" target="_blank" rel="noopener">Read paper <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></li>
+      </ol>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap footer-content">
+      <section class="footer-contact" aria-labelledby="contact-title">
+        <div>
+          <h2 id="contact-title">Let's stay in touch</h2>
+          <p>For inquiries, collaboration or app support</p>
+        </div>
+        <a class="email-link" href="mailto:AliAbbasAbbod17@gmail.com"><bdi>AliAbbasAbbod17@gmail.com</bdi><span aria-hidden="true">↗</span></a>
+      </section>
+      <nav class="footer-links" aria-label="External links">
+        <a href="https://github.com/AliAbbasAbbod" lang="en" dir="ltr">GitHub</a>
+        <a href="https://orcid.org/0000-0002-1597-9958" lang="en" dir="ltr">ORCID</a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId=59653103100" lang="en" dir="ltr">Scopus</a>
+      </nav>
+      <div class="footer-copyright"><bdi>© 2026 Ali Abbas Abbod</bdi><span class="visits" id="visits" hidden><span aria-hidden="true">👁</span> <bdi id="visits-count"></bdi> visits</span></div>
+    </div>
+  </footer>
+  <script>
+    (function(){
+      const button=document.getElementById('theme');
+      button.hidden=false;
+      let dark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+      try{const saved=localStorage.getItem('ali-theme');if(saved==='dark'||saved==='light')dark=saved==='dark';}catch(error){}
+      function update(){document.body.classList.toggle('dark',dark);button.setAttribute('aria-pressed',String(dark));button.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');button.querySelector('.theme-label').textContent=dark?'Light mode':'Dark mode';}
+      update();
+      button.addEventListener('click',function(){dark=!dark;update();try{localStorage.setItem('ali-theme',dark?'dark':'light');}catch(error){}});
+    })();
+    (function(){
+      const wrap=document.getElementById('lang-menu'),btn=document.getElementById('lang-btn'),list=document.getElementById('lang-list');
+      const items=Array.from(list.querySelectorAll('a'));const rtl=document.documentElement.dir==='rtl';
+      wrap.hidden=false;
+      /* Opened from disk (file://), a folder link shows a folder listing or an error, so point at index.html. */
+      if(location.protocol==='file:')items.forEach(function(x){x.href=x.getAttribute('href').replace(/\/$/,'/index.html');});
+      document.body.appendChild(list); /* The bar's backdrop-filter would otherwise trap and clip the fixed list. */
+      function place(){const r=btn.getBoundingClientRect();list.style.top=(r.bottom+6)+'px';if(rtl){list.style.left=Math.max(8,r.left)+'px';list.style.right='auto';}else{list.style.right=Math.max(8,window.innerWidth-r.right)+'px';list.style.left='auto';}}
+      function open(focusIndex){list.hidden=false;place();btn.setAttribute('aria-expanded','true');if(focusIndex!=null)items[focusIndex].focus();}
+      function close(returnFocus){if(list.hidden)return;list.hidden=true;btn.setAttribute('aria-expanded','false');if(returnFocus)btn.focus();}
+      btn.addEventListener('click',function(){list.hidden?open():close();});
+      btn.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();open(e.key==='ArrowDown'?0:items.length-1);}});
+      list.addEventListener('keydown',function(e){const i=items.indexOf(document.activeElement);
+        if(e.key==='ArrowDown'){e.preventDefault();items[(i+1)%items.length].focus();}
+        else if(e.key==='ArrowUp'){e.preventDefault();items[(i-1+items.length)%items.length].focus();}
+        else if(e.key==='Escape'){e.preventDefault();close(true);}
+        else if(e.key==='Tab'){close(false);}});
+      document.addEventListener('click',function(e){if(!wrap.contains(e.target)&&!list.contains(e.target))close(false);});
+      document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true);});
+      function follow(){if(!list.hidden)place();}
+      window.addEventListener('resize',follow);
+      window.addEventListener('scroll',follow,{passive:true});
+      btn.closest('.body-actions').addEventListener('scroll',follow,{passive:true});
+    })();
+    (function(){var n=document.querySelectorAll('#papers .paper').length,el=document.querySelector('[data-stat="papers"]');if(el&&n)el.textContent=n;})();
+    (function(){var n=document.querySelectorAll('#apps-list .app').length,el=document.querySelector('[data-stat="apps"]');if(el&&n)el.textContent=n;})();
+    (function(){
+      const bar=document.getElementById('filters');
+      const apps=Array.from(document.querySelectorAll('#apps-list .app'));
+      const buttons=Array.from(bar.querySelectorAll('button'));
+      buttons.forEach(function(b){
+        const f=b.dataset.filter;
+        b.querySelector('.count').textContent='('+apps.filter(function(a){return f==='all'||a.dataset.cat===f;}).length+')';
+        b.addEventListener('click',function(){
+          buttons.forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
+          apps.forEach(function(a){a.hidden=!(f==='all'||a.dataset.cat===f);});
+        });
+      });
+      bar.hidden=false;
+    })();
+    (function(){
+      const cards=Array.from(document.querySelectorAll('#apps-list .app'));
+      if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      const observer=new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
+        });
+      },{threshold:.12});
+      cards.forEach(function(card){card.classList.add('reveal-pending');observer.observe(card);});
+    })();
+  </script>
+  <script>
+    /* Visit counter (GoatCounter). */
+    (function(){
+      var GC='aliabbasabbod';
+      if(!GC)return;
+      var base='https://'+GC+'.goatcounter.com';
+      var s=document.createElement('script');
+      s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter',base+'/count');
+      document.body.appendChild(s);
+      fetch(base+'/counter/TOTAL.json').then(function(r){return r.ok?r.json():Promise.reject();}).then(function(d){
+        var n=typeof d.count==='number'?d.count.toLocaleString('en-US'):String(d.count||'').trim();
+        if(!n||n==='0')return;
+        document.getElementById('visits-count').textContent=n;
+        document.getElementById('visits').hidden=false;
+      }).catch(function(){});
+    })();
+  </script>
+</body>
+</html>
