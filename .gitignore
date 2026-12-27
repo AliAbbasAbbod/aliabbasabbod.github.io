@@ -1,0 +1,7 @@
+# Android build files (AAB/APK) are large and are not part of the site
+apps/
+*.aab
+*.apk
+
+# Local backups
+index.backup-*.html
